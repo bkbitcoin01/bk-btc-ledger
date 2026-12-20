@@ -1,0 +1,17 @@
+# REVEALS
+
+Every line released by the rule, newest first. Each is published with its salt and
+Merkle proof in the matching `reveals/*.reveal.json`, and the day's commitment file
+is published beside it so completeness can be counted. See ../VERIFY.md.
+
+## 2026
+
+| Sealed day | Item | Line | Released because |
+|---|---|---|---|
+| 2026-09-21 | `date` | date: 2026-09-21 | sealed 2026-09-21 + 90d |
+| 2026-09-21 | `allocation` | allocation: 3 slots, 33.3% each · Boss Method Scoreboard | sealed 2026-09-21 + 90d |
+| 2026-09-21 | `spec` | spec: scanner b95628253f00 · backtest 79d0988c5702 · proof ecc22dfe86b3 | sealed 2026-09-21 + 90d |
+| 2026-09-21 | `btc_in` | BTC IN:    1.000 | sealed 2026-09-21 + 90d |
+| 2026-09-21 | `btc_today` | BTC TODAY: 1.067 | sealed 2026-09-21 + 90d |
+| 2026-09-21 | — | **NOTE:** Each revealed line proves membership in that day's sealed record. Unrevealed lines remain sealed and are not recoverable from this file. | RULE.md §6 |
+
