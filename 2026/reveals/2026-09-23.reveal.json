@@ -1,0 +1,117 @@
+{
+ "version": "MERKLE-V1",
+ "date": "2026-09-23",
+ "merkle_root": "7c553e405e15bec6ec34b1fa10834db5cc3f188fa9da961def2a2af16b14ac08",
+ "commitment_sha256": "d1d3d55ac18c17933a7a01d1f09443e024d3edbd278bab317623fe9eb968b733",
+ "revealed": [
+  {
+   "item_id": "date",
+   "level": "HEADER",
+   "text": "date: 2026-09-23",
+   "salt": "ecbfc11c57475b5dbf7a3a38dcccbba7335d1e3a5969e730df8f815cb34869b4",
+   "proof": [
+    {
+     "pos": "right",
+     "hash": "62a6c7f4ed0e15e230f43a1197c8febac663a98b9eae055ad76e0eecdca7d46f"
+    },
+    {
+     "pos": "right",
+     "hash": "1c835f8b1fa61b43261884eb472453c54721f94fc445832a9fdce70626d47cab"
+    },
+    {
+     "pos": "right",
+     "hash": "6fb10bcdbdb60a5c3d6fd4748be9c7f5e2faf1a56ce79d323cdff42e0c4d1c6d"
+    }
+   ]
+  },
+  {
+   "item_id": "allocation",
+   "level": "HEADER",
+   "text": "allocation: 3 slots, 33.3% each · Boss Method Scoreboard",
+   "salt": "d264a1a655d870ab2471d3897ef1abd0283cbc9178d923899b6c7057e9a880ed",
+   "proof": [
+    {
+     "pos": "left",
+     "hash": "a0bb85702ae9ebd0dd5ed4ba79f785de8b4aee941fc7546a46b4d7bfd762ddc0"
+    },
+    {
+     "pos": "right",
+     "hash": "1c835f8b1fa61b43261884eb472453c54721f94fc445832a9fdce70626d47cab"
+    },
+    {
+     "pos": "right",
+     "hash": "6fb10bcdbdb60a5c3d6fd4748be9c7f5e2faf1a56ce79d323cdff42e0c4d1c6d"
+    }
+   ]
+  },
+  {
+   "item_id": "spec",
+   "level": "HEADER",
+   "text": "spec: scanner 71dbcfac2113 · backtest 79d0988c5702 · proof ecc22dfe86b3",
+   "salt": "117a1f2ff4fabce3badbe949cc4975e315bdea327762f82c145ae1a7a5b1f397",
+   "proof": [
+    {
+     "pos": "right",
+     "hash": "9f872179a3cba86124487ddbb7d01f85f68ea3224ebb1a32d3bad4f188d35f82"
+    },
+    {
+     "pos": "left",
+     "hash": "953dc3c44fc5e5addb5cc2e2399f5772398441c9c18ca3ecab7d0ba0bcedd3ad"
+    },
+    {
+     "pos": "right",
+     "hash": "6fb10bcdbdb60a5c3d6fd4748be9c7f5e2faf1a56ce79d323cdff42e0c4d1c6d"
+    }
+   ]
+  },
+  {
+   "item_id": "btc_in",
+   "level": "HEADER",
+   "text": "BTC IN:    1.000",
+   "salt": "2bf56cd479f3d374e0c05081756c544754f528853001ce8e25c59520befccecf",
+   "proof": [
+    {
+     "pos": "right",
+     "hash": "44dbdf32895a9298a8c306bf002f64b125500ea186d8ac544f535dcfc9b9f7f0"
+    },
+    {
+     "pos": "left",
+     "hash": "2b35e1ad020e1c7dd04450897bbf3cd431a425a1225abe08347d2a47ba104527"
+    },
+    {
+     "pos": "left",
+     "hash": "b3777cc493da1b1b4f0f0769fe0d03d16723d187e48ce880a936f3829b02c9ff"
+    }
+   ]
+  },
+  {
+   "item_id": "btc_today",
+   "level": "HEADER",
+   "text": "BTC TODAY: 1.117",
+   "salt": "d0a4cbd5775bef66f47b7ea2d8ec1ab4bf695d3d256d3f7aed0c9fe9deb9a100",
+   "proof": [
+    {
+     "pos": "left",
+     "hash": "a3692c849ba656e8d8702a9ddce7d26d666c542a8074528b389d34049faa302f"
+    },
+    {
+     "pos": "left",
+     "hash": "2b35e1ad020e1c7dd04450897bbf3cd431a425a1225abe08347d2a47ba104527"
+    },
+    {
+     "pos": "left",
+     "hash": "b3777cc493da1b1b4f0f0769fe0d03d16723d187e48ce880a936f3829b02c9ff"
+    }
+   ]
+  }
+ ],
+ "note": "Each revealed line proves membership in that day's sealed record. Unrevealed lines remain sealed and are not recoverable from this file.",
+ "reasons": {
+  "date": "sealed 2026-09-23 + 90d",
+  "allocation": "sealed 2026-09-23 + 90d",
+  "spec": "sealed 2026-09-23 + 90d",
+  "btc_in": "sealed 2026-09-23 + 90d",
+  "btc_today": "sealed 2026-09-23 + 90d"
+ },
+ "verify": "Each line: leaf = sha256(salt_bytes || text); fold with the proof to reach merkle_root; the commitment file beside this one hashes to the value posted publicly that day. See VERIFY.md."
+}
