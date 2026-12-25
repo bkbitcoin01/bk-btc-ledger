@@ -8,6 +8,12 @@ is published beside it so completeness can be counted. See ../VERIFY.md.
 
 | Sealed day | Item | Line | Released because |
 |---|---|---|---|
+| 2026-09-26 | `date` | date: 2026-09-26 | sealed 2026-09-26 + 90d |
+| 2026-09-26 | `allocation` | allocation: 3 slots, 33.3% each · Boss Method Scoreboard | sealed 2026-09-26 + 90d |
+| 2026-09-26 | `spec` | spec: scanner 3b4d530faccb · backtest 79e6908daae6 · proof 016baf474779 | sealed 2026-09-26 + 90d |
+| 2026-09-26 | `btc_in` | BTC IN:    1.000 | sealed 2026-09-26 + 90d |
+| 2026-09-26 | `btc_today` | BTC TODAY: 1.176 | sealed 2026-09-26 + 90d |
+| 2026-09-26 | — | **NOTE:** Each revealed line proves membership in that day's sealed record. Unrevealed lines remain sealed and are not recoverable from this file. | RULE.md §6 |
 | 2026-09-25 | `date` | date: 2026-09-25 | sealed 2026-09-25 + 90d |
 | 2026-09-25 | `allocation` | allocation: 3 slots, 33.3% each · Boss Method Scoreboard | sealed 2026-09-25 + 90d |
 | 2026-09-25 | `spec` | spec: scanner e11227625078 · backtest 79e6908daae6 · proof 016baf474779 | sealed 2026-09-25 + 90d |
