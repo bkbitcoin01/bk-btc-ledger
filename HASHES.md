@@ -110,5 +110,6 @@ inside it. Genesis (17 September) sealed the rule before any coin was chosen and
 | 2026-12-25 | `3119bf23c2396537c1e3a2577e447a80a4bb31d8498ebeb9a4c1c7c6fd8d7a22` |
 | 2026-12-26 | `85a06c3d0f985231c3035ed92b652bf205a37aabd200f5272d61175de0750cb9` |
 | 2026-12-27 | `59da9fcad906948ffd19b4211c9459c79c403c6f34c288348e0288c167cc8ef1` |
+| 2026-12-28 | `a7d454dd4b9682a66bfc0a5456d96d5c25c17bebe9bc49de264eb3674eac56aa` |
 
 Verify any row: hash the matching file from this repository and compare. See VERIFY.md.
